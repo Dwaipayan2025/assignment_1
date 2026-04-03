@@ -1,0 +1,494 @@
+/*Universal*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*common class*/
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+}
+section img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+img{
+    max-width: 100%;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    width: 100px;
+    display: block;
+}
+h1,.heading-1{
+    text-transform: capitalize;
+    font-size: 80px;
+    font-weight: 500;
+    color: white;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+h2,.heading-2{
+    text-transform: capitalize;
+    font-size: 60px;
+    font-weight: 400;
+    color: rgb(0, 0, 0);
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+h3,.heading-3{
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+p{
+    color: white;
+    text-transform: capitalize;
+    line-height: 1.2;
+    margin: 0 0 20px;
+    font-size: 18px;
+    font-weight: 200;
+}
+span{
+    text-transform: uppercase;
+}
+.cmn-gap{
+    padding: 100px 0;
+}
+/*navbar*/
+.cmn-btn{
+    background-color:rgb(43, 58, 43) ;
+    border-radius: 31px;
+    font-size:18px ;
+    font-weight: 200;
+    text-transform: capitalize;
+    padding:20px 40px ;
+    color: white;
+    margin: 0 0 5px;
+    display: inline-block;
+}
+.cmn-btn:hover{
+    background-color: rgb(2, 130, 250);
+}
+.another{
+    background-color: rgba(0, 0, 255, 0);
+    color: black;
+    border: 1px solid black;
+}
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.nav-link{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-left: auto;
+}
+.nav-link li a{
+    margin-right: 20px;
+    color: #333;
+    text-transform: capitalize;
+    display: block;
+}
+.nav-link li a:hover{
+    color: red;
+}
+.header{
+    padding: 10px 0;
+}
+.nav-right{
+    padding: 24px;
+}
+
+/*banner*/
+.banner{
+    background: url(../image/banner.jpg)no-repeat;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.banner-child{
+    padding-top: 50px;
+    width: 60%;
+    text-align: center;
+   
+}
+.banner-text{
+    font-size: 18px;
+    font-weight: 200;
+    color: white;
+    text-transform: capitalize;
+}
+
+.ban-btn{
+    color: black;
+    background-color: white
+
+}
+.ban{
+    color: antiquewhite;
+}
+span{
+    color: rgb(10, 6, 0);
+}
+/*about*/
+.left,.right{
+    width: 50%;
+   padding: 0 15px;
+}
+.about-child{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.image1{
+    height: 400px;
+    width: 250px;
+    position: relative;
+    border-radius: 30px;
+}
+.image2{
+    height: 400px;
+    width: 200px;
+    position: absolute;
+    border-radius: 30px;
+    margin: 0 10px;
+}
+.para-1,.para-2{
+    color: black;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+/*card*/
+.card-child{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.cmn-card{
+    width: calc(33.33% - 10px);
+    border: 1px solid black;
+    padding: 20px ;
+    border-radius: 20px;
+}
+.card-para{
+    color: black;
+}
+#green{
+    background-color:rgb(38, 96, 151) ;
+}
+#white{
+    color: white;
+}
+.lower-card{
+    text-align: center;
+    padding: 10px;
+    margin: 0 0 5px;
+}
+.right-card{
+    margin-left: auto;
+    width: 40%;
+    padding: 0 10px;
+    
+}
+.upper-card{
+    display: flex;
+    margin-left: auto;
+}
+#big{
+    font-size: 30px;
+}
+/* swiper */
+ .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+/*footer*/
+.footer-child{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.cmn-footer{
+    width: 25%;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+.footer{
+    padding: 50px 50px;
+}
+.cmn-footer ul li a{
+    display: block;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+.cmn-footer ul li a{
+    display: block;
+    color: black;
+   
+}
+.cmn-footer ul li a:hover{
+    color: red;
+}
+
+.copy-sec{
+   text-align: center;
+}
+.icon li a{
+   margin-left: 10px;
+   
+}  
+.footer-head{
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* media query */
+@media (min-width: 320px) and (max-width: 575.98px) {
+
+    /* Headings */
+    h1 { font-size: 36px; }
+    h2 { font-size: 28px; }
+
+    /* Navbar */
+    .nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo{
+        width: 70px;
+        display: block;
+    }
+
+    .nav-link {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        margin: 15px 0;
+    }
+    .hamburger{
+        display: block;
+    }
+
+    .nav-right {
+        padding: 10px 0;
+        text-align: center;
+    }
+    .cmn-btn{
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    /* Banner */
+    .banner {
+        border-radius: 0;
+        min-height: 80vh;
+    }
+
+    .banner-child {
+        text-align: center;
+        padding-top: 100px;
+        width: 100%;
+    }
+
+    /* About */
+    .about-child {
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .image1,
+    .image2 {
+        width: 100%;
+        height: auto;
+        position: static;
+        margin-bottom: 15px;
+    }
+
+    /* Cards */
+    .upper-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .right-card {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .card-child {
+        flex-direction: column;
+    }
+
+    .cmn-card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .footer{
+        padding: 30px 15px;
+    }
+
+    .footer-child {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cmn-footer {
+        width: 100%;
+        padding: 0px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .foot{
+        color: black;
+    }
+
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .cmn-btn{
+        padding: 7px;
+        font-size: 14px;
+    }
+     .hamburger{
+        display: block;
+    }
+    .nav-link{
+        display: none;
+    }
+
+    .about-child {
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .cmn-card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .cmn-footer {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    h1 { font-size: 50px; }
+    .cmn-btn{
+        padding: 10px;
+        font-size: 18px;
+    }
+    .nav-link{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+    }
+     .image1,
+    .image2 {
+        width: 100%;
+        height: auto;
+        position: static;
+        margin-bottom: 15px;
+    }
+
+
+    .cmn-card {
+        width: calc(50% - 10px);
+        margin-bottom: 20px;
+    }
+
+    .cmn-footer {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+   
+    .hamburger{
+        display: none !important;
+    }
+    
+    .cmn-card {
+        width: calc(33.33% - 10px);
+    }
+  
+    .cmn-btn{
+        padding: 10px 25px;
+        font-size: 16px;
+        font-weight: 300;
+    }
+    .another{
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    .cmn-footer {
+        width: 25%;
+    }
+
+}
+@media (min-width: 1200px) and (max-width: 1399.98px){
+     .hamburger{
+        display: none !important;
+    }
+
+}
+@media (min-width: 1400px) and (max-width: 1599.98px){
+    .hamburger{
+        display: none !important;
+    }
+}
